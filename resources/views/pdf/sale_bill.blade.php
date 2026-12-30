@@ -86,7 +86,7 @@
     <div class="container">
         <div class="company-info">
             <h2>Company Information</h2>
-            <p><strong>Company Name:</strong> Calpo </p>
+            <p><strong>Company Name:</strong> TradeFlow </p>
 
 
 

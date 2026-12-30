@@ -7,7 +7,7 @@ Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote')->hourly();
 
-Artisan::command('calpo:create-admin', function () {
+Artisan::command('tradeflow:create-admin', function () {
     $name = trim((string) $this->ask('Administrator name'));
     $email = trim((string) $this->ask('Administrator email'));
     $password = (string) $this->secret('Password (minimum 12 characters)');

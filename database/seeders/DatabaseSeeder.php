@@ -14,7 +14,7 @@ class DatabaseSeeder extends Seeder
     {
         // User::factory(10)->create();
 
-        // No default accounts. Create an administrator with php artisan calpo:create-admin.
+        // No default accounts. Create an administrator with php artisan tradeflow:create-admin.
         \App\Models\Category::factory(1)->create();
         \App\Models\Product::factory(5)->create();
         \App\Models\Supplier::factory(1)->create();

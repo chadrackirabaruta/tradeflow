@@ -1,6 +1,6 @@
-# Calpo — Inventory & Sales Management System
+# TradeFlow — Inventory & Sales Management Platform
 
-A full-stack Laravel business management application developed by **Chadrack Irabaruta**. Calpo brings stock management, purchasing, sales, invoicing and business reporting into one web application.
+A full-stack Laravel business management application developed by **Chadrack Irabaruta**. TradeFlow brings stock management, purchasing, sales, invoicing and business reporting into one web application.
 
 ## Features
 
@@ -33,18 +33,18 @@ flowchart LR
 Requirements: PHP 8.2+, Composer, Node.js/npm and MySQL.
 
 ```bash
-git clone https://github.com/chadrackirabaruta/calpo-inventory-sales.git
-cd calpo-inventory-sales
+git clone https://github.com/chadrackirabaruta/tradeflow.git
+cd tradeflow
 composer install
 npm install
 cp .env.example .env
 php artisan key:generate
 ```
 
-Create a new, empty MySQL database named `calpo`, import `database/schema.sql`, and configure the database connection in your local `.env`. The schema is structure-only; no original customer, transaction or account records are included. Historical migrations do not cover the complete final database, so do not run them over the imported schema.
+Create a new, empty MySQL database named `tradeflow`, import `database/schema.sql`, and configure the database connection in your local `.env`. The schema is structure-only; no original customer, transaction or account records are included. Historical migrations do not cover the complete final database, so do not run them over the imported schema.
 
 ```bash
-php artisan calpo:create-admin
+php artisan tradeflow:create-admin
 npm run build
 php artisan serve
 ```

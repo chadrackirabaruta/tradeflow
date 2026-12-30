@@ -110,7 +110,7 @@ return [
 
     'from' => [
         'address' => env('MAIL_FROM_ADDRESS', 'demo@example.invalid'),
-        'name' => env('MAIL_FROM_NAME', 'Calpo'),
+        'name' => env('MAIL_FROM_NAME', 'TradeFlow'),
     ],
 
 ];

@@ -1,4 +1,4 @@
--- Calpo development schema: structure only, no account, business or session records.
+-- TradeFlow development schema: structure only, no account, business or session records.
 SET FOREIGN_KEY_CHECKS=0;
 
 CREATE TABLE `cache` (
